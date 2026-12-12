@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" width="840" height="196" role="img" aria-label="Jae · web and mobile apps, TypeScript and Python">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="fade-right-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <pattern id="dots-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#57606a" fill-opacity="0.12"/>
+    </pattern>
+    <mask id="dots-mask-light">
+      <rect x="440" y="1" width="399" height="194" fill="url(#fade-right-light)"/>
+    </mask>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="839" height="195" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0.5" y="0.5" width="839" height="195" rx="12" fill="url(#bg-light)"/>
+    <rect x="440" y="1" width="399" height="194" fill="url(#dots-light)" mask="url(#dots-mask-light)"/>
+
+    <!-- Subtle geometric lattice / bracket vector accent -->
+    <g stroke="#1a7f5a" stroke-width="1" fill="none" opacity="0.16">
+      <path d="M 700 84 L 748 84 L 748 132"/>
+      <path d="M 724 104 L 776 104"/>
+      <path d="M 776 72 L 776 124"/>
+      <path d="M 678 124 L 686 124 L 686 132"/>
+      <path d="M 792 78 L 800 78 L 800 86"/>
+      <circle cx="748" cy="84" r="2.5" fill="#1a7f5a" fill-opacity="0.5" stroke="none"/>
+      <circle cx="776" cy="104" r="2.5" fill="#1a7f5a" fill-opacity="0.5" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="839" height="195" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Left column -->
+  <text x="40" y="48" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.8" fill="#1a7f5a">JAE · PHILIPPINES</text>
+
+  <text x="40" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#1f2328">
+    <tspan>Jae</tspan><tspan dx="12" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="400" letter-spacing="0" fill="#8c959f">@JaePyJs</tspan>
+  </text>
+
+  <text x="40" y="140" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#59636e">web &amp; mobile apps · typescript &amp; python</text>
+
+  <!-- Right column -->
+  <rect x="634" y="30" width="166" height="28" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="651" cy="44" r="3.5" fill="#1a7f5a"/>
+  <text x="726" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#24292f">open to dev roles</text>
+
+  <text x="800" y="156" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8c959f">// nah, i'd code</text>
+</svg>
